@@ -4,35 +4,31 @@ These files are templates. You probably shouldn't be copying them directly into 
 Change the file extension depending on which language you're using.
 
 ```run
-#- b
+[project:build]
 gcc -o executable_name src/*.c
-#/
 
-#- r
+[project:run]
+::default-phase build run
 ./executable_name
-#/
 ```
 
 ## C/C++ (Makefile/automake)
 
 ```run
-#- b
+[project:build]
 make
-#/
 
-#- r
+[project:run]
+::default-phase build run
 ./executable-name
-#/
 ```
 
 ## Rust (Cargo)
 
 ```run
-#- b!
+[project:build]
 cargo build
-#/
 
-#-
+[project:run]
 cargo run
-#/
 ```
